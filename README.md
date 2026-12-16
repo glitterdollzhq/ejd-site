@@ -1,6 +1,6 @@
 # ejd-site
 
-The public home of Emily Jane DeWoolfson's monthly magazine, served by GitHub Pages, and the permanent public links for every image used in posts and issues.
+The public home of Emily Jane DeWoolfson's quarterly magazine, served by GitHub Pages, and the permanent public links for every image used in posts and issues.
 
 | Folder | What goes there |
 | --- | --- |
